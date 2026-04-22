@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Georgia&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red-deep: #2a0805;
+  --color-brand-red-blood: #8b0000;
+  --color-brand-metal: #c0c0c0;
+  --color-brand-dark: #0a0a0a;
+  --color-brand-panel: #1c1c1c;
+  --color-brand-border: #3f3f3f;
+  --color-brand-user-bg: #2d3748;
+  
+  --font-serif: "Georgia", serif;
+  --font-display: "Cinzel", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-dark text-[#e5e7eb] font-serif;
+  }
+}
+
+.metal-text {
+  @apply font-bold tracking-widest uppercase text-brand-metal;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  width: 4px;
+}
+
+.scrollbar-hide::-webkit-scrollbar-thumb {
+  @apply bg-brand-red-blood/30 rounded-full;
+}
+
+.glass-panel {
+  @apply bg-brand-panel rounded-xl border border-brand-border shadow-2xl;
+}
+
+.message-user {
+  @apply bg-brand-user-bg self-end rounded-l-lg rounded-tr-lg shadow-md;
+}
+
+.message-bot {
+  @apply bg-brand-red-deep border-l-4 border-brand-red-blood self-start rounded-r-lg shadow-lg;
+}
+
+.main-gradient {
+  background: radial-gradient(circle at center, #2a0805 0%, transparent 100%);
+}
